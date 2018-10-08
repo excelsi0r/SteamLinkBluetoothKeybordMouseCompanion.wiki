@@ -1,5 +1,6 @@
 The project setup and compilation proved to be quite the challenge. Multiple modules needed to be configured in order to be possible to compile the multiple prototypes used during the proof of concept phase. 
 
+## Architecture
 First of all the steamlink is different from common PC/laptop. While a common computer uses the `x86_64` architecture, Steam Link uses a `ARMv7` architecture. More detailed a `ARMv7a` architecture. Additional packages or development tools might need to be downloaded and installed manually under an architecture code `armhf`. I uses a Linux firmware called `3.8.13-mrvl` based on the `3.8` version. In order to compile, the gnu C library `2.19` is used. This library has a different folder structure from the current release. Given that, some headers in C code might need to be updated accordingly.
 
 To develop steamlink terminal apps we need ssh access to it. The SteamLink SDK github provides a tutorial to enable ssh connection in steamlink. This setup chapter assumes you have already enabled ssh connection to your steamlink.
