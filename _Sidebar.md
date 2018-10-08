@@ -1,2 +1,4 @@
-0) Home
-1) Proof-of-concept.md
+Home
+Proof of Concept
+Research
+References
