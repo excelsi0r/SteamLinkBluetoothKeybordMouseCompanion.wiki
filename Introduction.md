@@ -1,5 +1,6 @@
-## Introduction
 The objective of this project is to create a support keyboard, mouse and gamepad to help with steam link user interaction. The app is to be developed to android in a first initial release and the communication is featured via bluetooth. No need to buy additional mouse, keyboard or second gamepad. No need to always move the peripherals arround. The bluetooth data transfer was choosen because the steam link supports bluetooth. Given that, in some conditions users might not have wireless connection due to distance reasons. However, bluetooth will always be close to the players because a proper close quarters interactions is needed with steam link.
+
+This following chapters talk about the proof of concept, steps executed in order to prove that this project could be implemented. Followed by the Setup page, in which is described all the research done in order to successfully execute the proof of concept steps. Finally a references page, a list of every external resource needed during the development of this project.
 
 ## Proof of concept
 In order to test if this project could be developed it required different proto-testing phases. These phases are:
@@ -60,9 +61,6 @@ Follow additional instructions in your Android device or SteamLink Terminal and 
 Additionally, it might be required to change the permissions of "/dev/uinput" depending on which user is attempting to open. Normal users might not be able to open the file, either change permissions to open and edit for the current user or execute as root.
 
 Given that RFCOMM sockets behave like TCP/IP, ensuring data reliability might not be very useful when talk about a real-time user interaction with interfaces such as mousepad. Sometimes there might be a small "Lag", this happens because the RFCOMM channel is trying to get every information without errors, generating accumulated traffic. An attempt with L2CAP sockets, which behave like UDP, would be the best approach for interfaces like Mousepad. However, android only supports RFCOMM connections.
-
-## Steam link MAC used to test information
-- Bluetooth Adapter address: E0:31:9E:07:07:66
 
 ## References
 - Linux Kernel, uinput module: https://www.kernel.org/doc/html/v4.16/input/uinput.html
