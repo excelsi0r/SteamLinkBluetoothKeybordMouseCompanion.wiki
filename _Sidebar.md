@@ -1,5 +1,5 @@
 * [Home](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki)
 * [Proof of Concept](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Proof-of-Concept)
 * [Research](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research)
- * [Architecture Overview](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#architecture-overview)
+  * [Architecture Overview](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#architecture-overview)
 * [References](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/References)
