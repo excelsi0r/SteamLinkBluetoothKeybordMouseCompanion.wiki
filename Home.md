@@ -62,6 +62,8 @@ Follow additional instructions in your Android device or SteamLink Terminal and 
 
 Additionally, it might be required to change the permissions of "/dev/uinput" depending on which user is attempting to open. Normal users might not be able to open the file, either change permissions to open and edit for the current user or execute as root.
 
+Given that RFCOMM sockets behave like TCP/IP, ensuring data reliability might not be very useful when talk about a real-time user interaction with interfaces such as mousepad. Sometimes there might be a small "Lag", this happens because the RFCOMM channel is trying to get every information without errors, generating accumulated traffic. An attempt with L2CAP sockets, which behave like UDP, would be the best approach for interfaces like Mousepad. However, android only supports RFCOMM connections.
+
 ## Steam link MAC used to test information
 - Bluetooth Adapter address: E0:31:9E:07:07:66
 
