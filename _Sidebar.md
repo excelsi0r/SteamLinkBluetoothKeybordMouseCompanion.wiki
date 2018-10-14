@@ -10,5 +10,6 @@
   * [Bluetooth Android Overview](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#bluetooth-android-overview)
   * [Bluetooth pairing with SteamLink](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#bluetooth-pairing-with-steamlink)
   * [Input interface permissions](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#input-interface-permissions)
+  * [SteamLink Startup Script](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#steamlink-creating-startup-script)
   * [Android Interface Lag](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#android-interface-lag)
 * [References](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/References)
