@@ -16,3 +16,4 @@
 - Linux Make Bluetooth Discoverable: https://gist.github.com/lexruee/7591755e7d8015f9f8b4
 - Bluetoothctl pairing: https://stackoverflow.com/questions/34709583/bluetoothctl-set-passkey
 - Bluetooth Bluez pairigin: https://docs.ubuntu.com/core/en/stacks/bluetooth/bluez/docs/reference/pairing/outbound
+- Creating a Raspbian Startup Script: https://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up
