@@ -1,0 +1,1 @@
+Here are all the diagrams for the architecture booth server side and client side
