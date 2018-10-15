@@ -12,4 +12,5 @@
   * [Input interface permissions](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#input-interface-permissions)
   * [SteamLink Startup Script](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#steamlink-creating-startup-script)
   * [Android Interface Lag](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/Research#android-interface-lag)
+* [Architecture](https://github.com/excelsi0r/SteamLinkBluetoothKeybordMouseCompanion/wiki/Architecture)
 * [References](https://github.com/excelsi0r/SteamLinkBluetoothController/wiki/References)
